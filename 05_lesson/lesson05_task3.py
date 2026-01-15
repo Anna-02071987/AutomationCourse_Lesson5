@@ -17,22 +17,22 @@ try:
     # Открыть браузер FireFox и перейти на страницу
     driver.get("http://the-internet.herokuapp.com/inputs")
     time.sleep(2)
-    
+
     # Найти поле ввода
     input_field = driver.find_element(By.TAG_NAME, "input")
-    
+
     # Ввести в поле текст Sky
     input_field.send_keys("Sky")
     time.sleep(2)
-    
+
     # Очистить это поле
     input_field.clear()
     time.sleep(2)
-    
+
     # Ввести в поле текст Pro
     input_field.send_keys("Pro")
     time.sleep(2)
-    
+
     print("Упражнение 3 выполнено успешно!")
 
 except Exception as e:

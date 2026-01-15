@@ -17,14 +17,14 @@ try:
     # Открыть браузер Google Chrome и перейти на страницу
     driver.get("http://uitestingplayground.com/classattr")
     time.sleep(2)
-    
+
     # Найти синюю кнопку по классу
     blue_button = driver.find_element(
         By.XPATH, "//button[contains(@class, 'btn-primary')]"
     )
     blue_button.click()
     time.sleep(3)
-    
+
     print("Упражнение 1 выполнено успешно!")
 
 except Exception as e:
